@@ -1,2 +1,16 @@
-__pycache__
-__pycache__/*
+__pycache__/
+*.py[cod]
+
+# Model weights — store on HuggingFace Hub, not in git
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+*.pth
+
+# HuggingFace checkpoint optimizer states
+optimizer.pt
+scheduler.pt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
