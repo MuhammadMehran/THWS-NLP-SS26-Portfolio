@@ -1,0 +1,32 @@
+{
+  "method": "RoBERTa-large + LoRA",
+  "base_model": "roberta-large",
+  "max_length": 256,
+  "epochs_trained": 3,
+  "val_accuracy": 0.9872,
+  "val_f1": 0.9871,
+  "test_accuracy": 0.9855,
+  "test_f1": 0.9854,
+  "train_time_min": 43.46,
+  "total_params": 355361794,
+  "trainable_params": 1838082,
+  "trainable_pct": 0.517,
+  "requires_gpu": true,
+  "lora_config": {
+    "r": 8,
+    "lora_alpha": 16,
+    "target_modules": [
+      "value",
+      "query"
+    ],
+    "lora_dropout": 0.1
+  },
+  "training_args": {
+    "learning_rate": 0.0001,
+    "per_device_train_batch_size": 16,
+    "num_train_epochs": 3,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "fp16": true
+  }
+}

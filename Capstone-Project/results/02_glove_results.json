@@ -1,0 +1,25 @@
+{
+  "method": "GloVe (100-dim) + MLP",
+  "embedding_model": "glove-wiki-gigaword-100",
+  "default": {
+    "val_accuracy": 0.9447,
+    "val_f1": 0.9443,
+    "test_accuracy": 0.9474,
+    "test_f1": 0.9472
+  },
+  "grid_search_best": {
+    "best_params": {
+      "activation": "relu",
+      "alpha": "0.0001",
+      "hidden_layer_sizes": "(512,)"
+    },
+    "cv_f1": 0.944,
+    "val_accuracy": 0.9945,
+    "val_f1": 0.9944,
+    "test_accuracy": 0.9438,
+    "test_f1": 0.9436
+  },
+  "grid_search_time_s": 2374.77,
+  "trainable_params": 52225,
+  "requires_gpu": false
+}
